@@ -3,51 +3,85 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Enjazaty انجازاتي</title>
-<meta name="description" content="Enjazaty — tasks, habits, journal and mood tracker. انجازاتي — مهامك وعاداتك ويومياتك ومزاجك في مكان واحد.">
+<title>انجازاتي · Enjazaty — مهامك وعاداتك وصلاتك في مكان واحد</title>
+<meta name="description" content="انجازاتي: نظّم يومك وعاداتك، تابع صلواتك وورد القرآن والأذكار، مع سبحة إلكترونية ومؤقت تركيز. مجاني على Google Play.">
+<meta property="og:title" content="انجازاتي — نظّم يومك وقرّب من ربنا">
+<meta property="og:description" content="مهامك وعاداتك وصلاتك وورد القرآن في تطبيق واحد. حمّله مجانًا من Google Play.">
+<meta property="og:image" content="https://krm-studio.github.io/enjazaty/og.jpg">
+<meta property="og:url" content="https://krm-studio.github.io/enjazaty/">
+<meta property="og:type" content="website">
 <link rel="icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;800&family=El+Messiri:wght@700&family=Amiri+Quran&display=swap" rel="stylesheet">
 <style>
-  :root { --text:#2b2233; --muted:#6b6475; --accent:#7C3AED; --bg:#fff7fb; --card:#ffffff; }
-  @media (prefers-color-scheme: dark) { :root { --text:#ece9f5; --muted:#b3adc4; --accent:#b69cf0; --bg:#15131c; --card:#1f1c29; } }
-  * { box-sizing: border-box; }
-  body { margin:0; background:var(--bg); color:var(--text); font:17px/1.7 Tahoma, system-ui, "Segoe UI", Roboto, sans-serif; }
-  main { max-width:720px; margin:0 auto; padding:40px 16px 64px; text-align:center; }
-  img { width:120px; height:120px; border-radius:28px; box-shadow:0 10px 30px rgba(124,58,237,.18); }
-  h1 { margin:18px 0 4px; font-size:34px; }
-  .en { direction:ltr; }
-  .card { background:var(--card); border-radius:20px; padding:18px 22px; margin:20px 0; text-align:start; }
-  a { color:var(--accent); font-weight:600; }
-  .muted { color:var(--muted); font-size:14px; }
+:root{--ink:#5B2D2F;--rose:#C9545A;--muted:#8C6762;--bg:#FDF3EE;--card:#fff;--line:#F2D5CC}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(120% 60% at 80% 0%,#FFF8F4,#FDF0EA 50%,#F8DCD3);color:var(--ink);font:17px/1.8 Cairo,Tahoma,sans-serif}
+main{max-width:1000px;margin:0 auto;padding:32px 16px 48px}
+.hero{text-align:center;padding:24px 0}
+.logo{width:112px;height:112px;border-radius:28px;box-shadow:0 14px 34px rgba(201,84,90,.25)}
+h1{font-family:'El Messiri',Cairo;font-size:clamp(34px,7vw,56px);margin:14px 0 0;line-height:1.3}
+.sub{font-size:clamp(18px,3.4vw,24px);color:var(--rose);font-weight:700;margin:4px 0 10px}
+.lead{max-width:620px;margin:0 auto 22px;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--rose);color:#fff;text-decoration:none;font-weight:800;font-size:20px;padding:14px 34px;border-radius:999px;box-shadow:0 12px 26px rgba(201,84,90,.32)}
+.btn:hover{filter:brightness(1.06)}
+.note{font-size:14px;color:var(--muted);margin-top:10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:18px;margin:40px 0}
+.f{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:12px;text-align:center;box-shadow:0 10px 24px rgba(150,70,60,.07)}
+.f img{width:100%;border-radius:16px;display:block;aspect-ratio:9/16;object-fit:cover;object-position:top}
+.f h3{margin:10px 0 0;font-size:18px}
+.f p{margin:2px 0 4px;font-size:14px;color:var(--muted);line-height:1.6}
+.ayah{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px 18px;text-align:center;margin:10px 0 34px}
+.ayah q{font-family:'Amiri Quran',serif;font-size:clamp(24px,5vw,34px);quotes:none;line-height:2}
+.ayah small{display:block;color:var(--muted)}
+ul.list{columns:2;column-gap:28px;max-width:760px;margin:0 auto 34px;padding:0 18px}
+ul.list li{break-inside:avoid;margin-bottom:6px}
+@media(max-width:560px){ul.list{columns:1}}
+footer{text-align:center;font-size:14px;color:var(--muted)}
+footer a{color:var(--rose)}
 </style>
 </head>
 <body>
 <main>
-  <img src="icon.png" alt="Enjazaty app icon">
-  <h1>انجازاتي · Enjazaty</h1>
-  <p>مهامك وعاداتك ويومياتك ومزاجك في مكان واحد — واحتفال بكل إنجاز ✨</p>
-  <p class="en">Tasks, habits, journal and mood in one place — and a celebration for every win ✨</p>
+<section class="hero">
+  <img class="logo" src="icon.png" alt="أيقونة انجازاتي">
+  <h1>انجازاتي</h1>
+  <div class="sub">نظّم يومك… وقرّب من ربنا 🤍</div>
+  <p class="lead">مهامك وعاداتك اليومية، صلواتك وورد القرآن وأذكارك، في تطبيق واحد بسيط وجميل. خطوات صغيرة كل يوم بأثر كبير على حياتك.</p>
+  <a class="btn" href="https://play.google.com/store/apps/details?id=com.krmstudio.enjazaty">📲 حمّله مجانًا من Google Play</a>
+  <div class="note">مجاني · عربي بالكامل · بلهجتك</div>
+</section>
 
-  <div class="card">
-    <p>✅ مهام وعادات وتذكيرات، ومنها تذكيرات حول مواقيت الصلاة</p>
-    <p>📔 يوميات امتنان وثقة بالنفس، وتتبّع المزاج</p>
-    <p>📊 إحصائيات وتوصيات، وتحديات ونقاط</p>
-    <p>🌍 بالعربية والإنجليزية والفرنسية</p>
-  </div>
+<section class="grid">
+  <div class="f"><img src="shots/00-tasks.jpg" alt="مهام اليوم" loading="lazy"><h3>مهامك وعاداتك</h3><p>خطط يومك وتابع عاداتك بسلسلة إنجاز ما تنكسرش</p></div>
+  <div class="f"><img src="shots/01-prayers.jpg" alt="الصلوات" loading="lazy"><h3>صلواتك الخمس</h3><p>سجّل صلاتك بلمسة بمواعيد مدينتك</p></div>
+  <div class="f"><img src="shots/02-khatmah.jpg" alt="الختمة" loading="lazy"><h3>ورد وختمة</h3><p>ورد يومي على قدّك وخريطة لأجزاء ختمتك</p></div>
+  <div class="f"><img src="shots/03-tasbeeh.jpg" alt="السبحة" loading="lazy"><h3>سبحة إلكترونية</h3><p>زي العدّاد اللي في إيدك وبتحفظ مجموعك</p></div>
+  <div class="f"><img src="shots/04-focus.jpg" alt="مؤقت التركيز" loading="lazy"><h3>مؤقت تركيز</h3><p>بومودورو وتذكير بشرب المية</p></div>
+</section>
 
-  <div class="card en">
-    <p>✅ Tasks, habits and reminders, including reminders around prayer times</p>
-    <p>📔 Gratitude and self-confidence journaling, and mood tracking</p>
-    <p>📊 Insights and recommendations, challenges and points</p>
-    <p>🌍 In Arabic, English and French</p>
-  </div>
+<section class="ayah">
+  <q>فَوَيْلٌ لِّلْمُصَلِّينَ ۝ ٱلَّذِينَ هُمْ عَن صَلَاتِهِمْ سَاهُونَ</q>
+  <small>سورة الماعون · ٤–٥</small>
+  <p>«انجازاتي» يذكّرك بصلاتك في وقتها، ويساعدك تحافظ عليها كل يوم.</p>
+</section>
 
-  <p>
-    <a href="privacy.html">سياسة الخصوصية · Privacy Policy</a>
-  </p>
-  <p class="muted">
-    KRM Studio · <a href="mailto:supportkrmstudio@gmail.com">supportkrmstudio@gmail.com</a> ·
-    <a href="https://www.tiktok.com/@enjazaty.app">TikTok</a>
-  </p>
+<ul class="list">
+  <li>✅ تذكيرات في وقتك أو حوالين مواعيد الصلاة</li>
+  <li>🎉 احتفال بكل مهمة وتحديات أسبوعية</li>
+  <li>🌙 أذكار الصباح والمساء والنوم بعدّاد</li>
+  <li>📖 تحديات ختمة في ٦٠ و٣٠ و١٥ و١٠ أيام</li>
+  <li>😊 مزاجك ويوميات امتنان مقفولة بالبصمة</li>
+  <li>💬 يكلّمك بلهجتك: مصري، خليجي، شامي، فصحى</li>
+</ul>
+
+<div class="hero" style="padding-top:0">
+  <a class="btn" href="https://play.google.com/store/apps/details?id=com.krmstudio.enjazaty">حمّل انجازاتي الآن</a>
+</div>
+
+<footer>
+  <p>KRM Studio · <a href="mailto:supportkrmstudio@gmail.com">supportkrmstudio@gmail.com</a> · <a href="privacy.html">سياسة الخصوصية · Privacy Policy</a></p>
+</footer>
 </main>
 </body>
 </html>

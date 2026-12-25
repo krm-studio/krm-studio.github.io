@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>انجازاتي · Enjazaty — مهامك وعاداتك وصلاتك في مكان واحد</title>
-<meta name="description" content="انجازاتي: نظّم يومك وعاداتك، تابع صلواتك وورد القرآن والأذكار، مع سبحة إلكترونية ومؤقت تركيز. مجاني على Google Play.">
+<meta name="description" content="انجازاتي: نظّم يومك وعاداتك، تابع صلواتك وورد القرآن والأذكار، مع سبحة إلكترونية ومؤقت تركيز وقوائم أمنيات. بالعربية والإنجليزية والفرنسية. مجاني على Google Play.">
 <meta property="og:title" content="انجازاتي — نظّم يومك وقرّب من ربنا">
 <meta property="og:description" content="مهامك وعاداتك وصلاتك وورد القرآن في تطبيق واحد. حمّله مجانًا من Google Play.">
 <meta property="og:image" content="https://krm-studio.github.io/enjazaty/og.jpg">
@@ -26,17 +26,18 @@ h1{font-family:'El Messiri',Cairo;font-size:clamp(34px,7vw,56px);margin:14px 0 0
 .btn{display:inline-flex;align-items:center;gap:10px;background:var(--rose);color:#fff;text-decoration:none;font-weight:800;font-size:20px;padding:14px 34px;border-radius:999px;box-shadow:0 12px 26px rgba(201,84,90,.32)}
 .btn:hover{filter:brightness(1.06)}
 .note{font-size:14px;color:var(--muted);margin-top:10px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:18px;margin:40px 0}
-.f{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:12px;text-align:center;box-shadow:0 10px 24px rgba(150,70,60,.07)}
+.grid{display:flex;flex-wrap:wrap;justify-content:center;gap:18px;margin:40px 0}
+.f{flex:0 1 220px;min-width:150px;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:12px;text-align:center;box-shadow:0 10px 24px rgba(150,70,60,.07)}
 .f img{width:100%;border-radius:16px;display:block;aspect-ratio:9/16;object-fit:cover;object-position:top}
 .f h3{margin:10px 0 0;font-size:18px}
 .f p{margin:2px 0 4px;font-size:14px;color:var(--muted);line-height:1.6}
 .ayah{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px 18px;text-align:center;margin:10px 0 34px}
 .ayah q{font-family:'Amiri Quran',serif;font-size:clamp(24px,5vw,34px);quotes:none;line-height:2}
+.ayah h2{margin:0;font-size:22px}
 .ayah small{display:block;color:var(--muted)}
 ul.list{columns:2;column-gap:28px;max-width:760px;margin:0 auto 34px;padding:0 18px}
 ul.list li{break-inside:avoid;margin-bottom:6px}
-@media(max-width:560px){ul.list{columns:1}}
+@media(max-width:560px){.grid{gap:12px}.f{flex:0 1 calc(50% - 6px);min-width:0}ul.list{columns:1}}
 footer{text-align:center;font-size:14px;color:var(--muted)}
 footer a{color:var(--rose)}
 </style>
@@ -49,15 +50,18 @@ footer a{color:var(--rose)}
   <div class="sub">نظّم يومك… وقرّب من ربنا 🤍</div>
   <p class="lead">مهامك وعاداتك اليومية، صلواتك وورد القرآن وأذكارك، في تطبيق واحد بسيط وجميل. خطوات صغيرة كل يوم بأثر كبير على حياتك.</p>
   <a class="btn" href="https://play.google.com/store/apps/details?id=com.krmstudio.enjazaty">📲 حمّله مجانًا من Google Play</a>
-  <div class="note">مجاني · عربي بالكامل · بلهجتك</div>
+  <div class="note">مجاني · عربي وإنجليزي وفرنسي · بلهجتك</div>
 </section>
 
 <section class="grid">
   <div class="f"><img src="shots/00-tasks.jpg" alt="مهام اليوم" loading="lazy"><h3>مهامك وعاداتك</h3><p>خطط يومك وتابع عاداتك بسلسلة إنجاز ما تنكسرش</p></div>
   <div class="f"><img src="shots/01-prayers.jpg" alt="الصلوات" loading="lazy"><h3>صلواتك الخمس</h3><p>سجّل صلاتك بلمسة بمواعيد مدينتك</p></div>
   <div class="f"><img src="shots/02-khatmah.jpg" alt="الختمة" loading="lazy"><h3>ورد وختمة</h3><p>ورد يومي على قدّك وخريطة لأجزاء ختمتك</p></div>
+  <div class="f"><img src="shots/07-beads.jpg" alt="مسبحة اليد بالخرز" loading="lazy"><h3>مسبحة بالخرز</h3><p>خشب وعقيق ولؤلؤ وفيروز، والحبة تنزل بلمسة</p></div>
   <div class="f"><img src="shots/03-tasbeeh.jpg" alt="السبحة" loading="lazy"><h3>سبحة إلكترونية</h3><p>زي العدّاد اللي في إيدك وبتحفظ مجموعك</p></div>
-  <div class="f"><img src="shots/04-focus.jpg" alt="مؤقت التركيز" loading="lazy"><h3>مؤقت تركيز</h3><p>بومودورو وتذكير بشرب المية</p></div>
+  <div class="f"><img src="shots/04-focus.jpg" alt="مؤقت التركيز" loading="lazy"><h3>مؤقت تركيز</h3><p>بومودورو بأوقات تختارها وإحصاءات لتركيزك</p></div>
+  <div class="f"><img src="shots/05-sounds.jpg" alt="الأصوات والأذان" loading="lazy"><h3>الأذان والأصوات</h3><p>أذان في وقته وتذكير قبله بعشر دقائق</p></div>
+  <div class="f"><img src="shots/06-wishlists.jpg" alt="قوائم الأمنيات" loading="lazy"><h3>قوائم أمنياتك</h3><p>اكتب أحلامك واحتفل بكل أمنية تتحقق</p></div>
 </section>
 
 <section class="ayah">
@@ -72,8 +76,17 @@ footer a{color:var(--rose)}
   <li>🌙 أذكار الصباح والمساء والنوم بعدّاد</li>
   <li>📖 تحديات ختمة في ٦٠ و٣٠ و١٥ و١٠ أيام</li>
   <li>😊 مزاجك ويوميات امتنان مقفولة بالبصمة</li>
+  <li>📱 ويدجت لشاشتك الرئيسية</li>
+  <li>🏋️ تمارين من البيت بدون أدوات</li>
+  <li>📰 مقالات قصيرة واختبارات خفيفة تفهّمك نفسك</li>
+  <li>🎨 ألوان وخطوط وخلفيات على ذوقك</li>
   <li>💬 يكلّمك بلهجتك: مصري، خليجي، شامي، فصحى</li>
 </ul>
+
+<section class="ayah" lang="en" dir="ltr">
+  <h2>Enjazaty in English</h2>
+  <p>Tasks, habits, prayer times, Quran wird, adhkar, a focus timer, journal and mood in one app. Available in Arabic, English and French, free on Google Play.</p>
+</section>
 
 <div class="hero" style="padding-top:0">
   <a class="btn" href="https://play.google.com/store/apps/details?id=com.krmstudio.enjazaty">حمّل انجازاتي الآن</a>
